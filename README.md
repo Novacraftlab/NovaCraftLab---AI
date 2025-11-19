@@ -1,2 +1,2 @@
-# NovaCraftLab---AI
+# NovaCraftLab-AI
 Personalised Bengali AI Tool
